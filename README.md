@@ -75,7 +75,7 @@
 
 ## 📌 Featured Projects
 
-### 📚 **Book distribution management system**
+### 📚 **Book distribution management system (Django/Tailwind Css/Chart.Js)**
 Application for managing the distribution of a company's books with analytical report of expenses by category.
 **https://github.com/SouleymaneTieba/rumi-press-django**
 
