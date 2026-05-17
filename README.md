@@ -101,5 +101,5 @@ A small modern portfolio.
 
 - 📧 Email: **meitetieba@gmail.com**
 - 💼 LinkedIn: *https://www.linkedin.com/in/souleymanetieba/*
-- 🧑‍💻 Portfolio: *https://meite-souleymane-tieba.netlify.app*
+- 🧑‍💻 Portfolio: *https://souleymanetieba.pages.dev/*
 - 📞 Contact:  *+225 0702020313*
